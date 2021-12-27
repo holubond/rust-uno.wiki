@@ -15,11 +15,12 @@ POST `/games`
 
 ```ts
 {
-  id: string
+  id: string,
+  jwt: string
 }
 ```
 
-*ID of the new game*
+*ID of the new game, jwt for the user*
 
 ### OTHER RESPONSES
 
