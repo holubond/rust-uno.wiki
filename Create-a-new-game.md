@@ -1,4 +1,4 @@
-## REQUEST
+### REQUEST
 
 POST `/games`
 
@@ -9,7 +9,7 @@ POST `/games`
 ```
 *name of the game creator*
 
-## EXPECTED RESPONSE
+### EXPECTED RESPONSE
 
 201
 
@@ -19,8 +19,8 @@ POST `/games`
 }
 ```
 
-*Link/url to the new game*
+*Link/url to the new game (e.g. www.runo.com/game/1-nuijsfhdui)*
 
-## OTHER RESPONSES
+### OTHER RESPONSES
 
 TODO
