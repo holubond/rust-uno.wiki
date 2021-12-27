@@ -1,6 +1,4 @@
-## Create a new game
-
-**REQUEST**
+## REQUEST
 
 POST `/games`
 
@@ -11,7 +9,7 @@ POST `/games`
 ```
 *name of the game creator*
 
-**EXPECTED RESPONSE**
+## EXPECTED RESPONSE
 
 201
 
@@ -23,5 +21,6 @@ POST `/games`
 
 *Link/url to the new game*
 
-**OTHER RESPONSES**
+## OTHER RESPONSES
+
 TODO
