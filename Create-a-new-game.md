@@ -15,11 +15,11 @@ POST `/games`
 
 ```ts
 {
-  link: string
+  id: string
 }
 ```
 
-*Link/url to the new game (e.g. www.runo.com/game/1-nuijsfhdui)*
+*ID of the new game*
 
 ### OTHER RESPONSES
 
