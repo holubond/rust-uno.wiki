@@ -83,10 +83,3 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
   message: String
 }
 ```
-
----
-
-# WebSocket Connection
-
-## WebSocket Open
-`GS/game/{gameID}/player/{token}`
