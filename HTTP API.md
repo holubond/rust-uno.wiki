@@ -21,7 +21,7 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 ```typescript
 {
   gameID: String,
-  server: String,
+  server: String, // IP (+port)
   token: String
 }
 ```
@@ -53,7 +53,7 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 `201` Created
 ```typescript
 {
-  server: String,
+  server: String, // IP (+port)
   token: String
 }
 ```
