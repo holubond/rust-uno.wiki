@@ -15,8 +15,8 @@ Po přijetí zprávy následuje kompletní překreslení obrazovky klienta.
 Pro hru, která ještě nezačala:
 ```typescript
 {
-  type: STATUS,
-  status: LOBBY,
+  type: 'STATUS',
+  status: 'LOBBY',
   author: String,
   you: String,      //jméno hráče, který žádal o status
   players: String[] //jména všech hráčů
@@ -26,8 +26,8 @@ Pro hru, která ještě nezačala:
 Pro běžící hru
 ```typescript
 {
-  type: STATUS,
-  status: RUNNING,
+  type: 'STATUS',
+  status: 'RUNNING',
   author: String,
   you: String,           //jméno hráče, který žádal o status
   currentPlayer: String, //jméno hráče na tahu
@@ -39,8 +39,8 @@ Pro běžící hru
     name: String,         //hráči, kteří už se zbavili karet v pořadí, v jakém skončili
   }[],
   cards: {
-    color: RED | YELLOW | GREEN | BLUE | BLACK,
-    type: VALUE | SKIP | REVERSE | DRAW2 | DRAW4 | WILD,
+    color: 'RED' | 'YELLOW' | 'GREEN' | 'BLUE' | 'BLACK',
+    type: 'VALUE' | 'SKIP' | 'REVERSE' | 'DRAW2' | 'DRAW4' | 'WILD',
     value: Number | undefined //pouze pokud je karta typu VALUE
   }[]
 }
@@ -49,8 +49,8 @@ Pro běžící hru
 Pro hru, která skončila
 ```typescript
 {
-  type: STATUS,
-  status: FINISHED,
+  type: 'STATUS',
+  status: 'FINISHED',
   author: String,
   you: String,
   players: String[] //hráči v pořadí, v jakém skončili
