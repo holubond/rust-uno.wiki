@@ -1,6 +1,4 @@
-Tato stránka popisuje komunikaci frontend-backend. Komunikace mezi Load Balancerem a herními servery definujeme později.
-
-Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/foo` tak značí zdroj `/foo` na Load Balanceru.
+Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/foo` tak značí zdroj `/foo` na Load Balanceru. Komunikace mezi LB a GS má stejný formát jako ta mezi klientem a LB.
 
 ---
 
@@ -11,7 +9,7 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 **POST** `LB/game`
 ```typescript
 {
-  name: String
+  name: String //jméno autora
 }
 ```
 
@@ -45,7 +43,7 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 **POST** `LB/game/{gameID}/player`
 ```typescript
 {
-  name: String
+  name: String //jméno autora
 }
 ```
 
