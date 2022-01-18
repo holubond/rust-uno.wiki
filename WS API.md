@@ -1,20 +1,21 @@
-# WebSocket Connection
-*Klient -> Game Server*
+Každá WS zpráva pro klienta obsahuje pole `type`, které definuje typ zprávy. Jednotlivé typy jsou rozepsány níže.
 
-## WebSocket event open
+##### Navázání spojení
+*Klient -> Game Server*
 `GS/game/{gameID}/player/{token}`
 
 ---
 
-# Game Status
+# STATUS
+
+Po přijetí zprávy následuje kompletní překreslení obrazovky klienta.
 
 *Game Server -> Klient*
-
-## WebSocket event message
 
 Pro hru, která ještě nezačala:
 ```typescript
 {
+  type: STATUS,
   status: LOBBY,
   author: String,
   you: String,      //jméno hráče, který žádal o status
@@ -25,6 +26,7 @@ Pro hru, která ještě nezačala:
 Pro běžící hru
 ```typescript
 {
+  type: STATUS,
   status: RUNNING,
   author: String,
   you: String,           //jméno hráče, který žádal o status
@@ -47,6 +49,7 @@ Pro běžící hru
 Pro hru, která skončila
 ```typescript
 {
+  type: STATUS,
   status: FINISHED,
   author: String,
   you: String,
