@@ -76,7 +76,7 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 }
 ```
 
-**Game has already started**
+**Game does not accept any new players**
 `410` Gone
 ```typescript
 {
