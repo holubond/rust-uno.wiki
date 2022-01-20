@@ -57,3 +57,50 @@ Pro hru, která skončila
 
 ---
 
+# PLAY CARD
+
+Hráč zahrál kartu
+
+*Server->klient*
+
+```typescript
+{
+  type: 'PLAY CARD',
+  who: String,    // jméno hráče, který zahrál kartu
+  next: String,   // jméno hráče, který je tímto vyzván k tahu
+  card: Card      // karta, která byla zahrána
+}
+```
+
+---
+
+# DRAW
+
+Hráč si líznul kartu/karty. Pokud je zpráva určena hráči, který si líznul, je `cards` typu `Card[]`, jinak `Number`
+
+*Server->klient*
+
+```typescript
+{
+  type: 'DRAW',
+  who: String,            // jméno hráče, který si líznul
+  next: String,           //jméno hráče, který je tímto vyzván k tahu
+  cards: Card[] | Number  // seznam/počet karet, které si hráč lízl
+}
+```
+
+---
+
+# FINISHED
+
+Oznámení o tom, že se hráč zbavil poslední karty a vyhrál
+
+*Server->klient*
+
+```typescript
+{
+  type: 'FINISHED',
+  who: String   //jméno hráče
+}
+```
+
