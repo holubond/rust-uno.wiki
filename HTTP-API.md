@@ -85,10 +85,9 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 
 # (Re)Start Game
 
-##### TODO: Způsob předání tokenu (Auth header?)
-
 ## Authorisation
 Pouze **Autor** hry
+JWT předán v `Authorisation` headeru
 
 ## HTTP Request
 
