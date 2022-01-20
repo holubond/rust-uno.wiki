@@ -81,3 +81,54 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
   message: String
 }
 ```
+---
+
+# (Re)Start Game
+
+##### TODO: Způsob předání tokenu (Auth header?)
+
+## Authorisation
+Pouze **Autor** hry
+
+## HTTP Request
+
+**POST** `GS/game/{gameID}/statusRunning`
+*Bez těla*
+
+## HTTP Response(s)
+
+**Success**
+`204` No Content
+*Bez těla*
+
+**No auth token provided by the client**
+`401` Unauthorised
+```typescript
+{
+  message: String
+}
+```
+
+**Token does not prove client is the Author**
+`403` Forbidden
+```typescript
+{
+  message: String
+}
+```
+
+**Game not found**
+`404` Not Found
+```typescript
+{
+  message: String
+}
+```
+
+**Game cannot be started ((re)start is available to games with status LOBBY or FINISHED)**
+`409` Conflict
+```typescript
+{
+  message: String
+}
+```
