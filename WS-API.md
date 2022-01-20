@@ -2,7 +2,7 @@ Každá WS zpráva pro klienta obsahuje pole `type`, které definuje typ zprávy
 
 ##### Navázání spojení
 *Klient -> Game Server*
-`GS/game/{gameID}/player/{token}`
+`GS/game/{gameID}/player/{name}/token/{token}`
 
 ---
 
@@ -35,9 +35,7 @@ Pro běžící hru
     name: String,
     cards: Number
   }[],
-  finishedPlayers: {
-    name: String,         //hráči, kteří už se zbavili karet v pořadí, v jakém skončili
-  }[],
+  finishedPlayers: String[],  //hráči, kteří už se zbavili karet v pořadí, v jakém skončili
   cards: {
     color: 'RED' | 'YELLOW' | 'GREEN' | 'BLUE' | 'BLACK',
     type: 'VALUE' | 'SKIP' | 'REVERSE' | 'DRAW2' | 'DRAW4' | 'WILD',
