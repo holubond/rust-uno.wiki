@@ -91,7 +91,7 @@ Hráč si líznul kartu/karty. Pokud je zpráva určena hráči, který si lízn
 
 ---
 
-# FINISHED
+# FINISH
 
 Oznámení o tom, že se hráč zbavil poslední karty a vyhrál
 
@@ -99,7 +99,7 @@ Oznámení o tom, že se hráč zbavil poslední karty a vyhrál
 
 ```typescript
 {
-  type: 'FINISHED',
+  type: 'FINISH',
   who: String   //jméno hráče
 }
 ```
