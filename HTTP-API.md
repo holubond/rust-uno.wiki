@@ -177,10 +177,20 @@ JWT předán v `Authorisation` headeru
 }
 ```
 
+**Player cannot draw - they have a card to play**
+`409` Conflict
+```typescript
+{
+  type: 'CANNOT_DRAW',
+  message: String
+}
+```
+
 **Game is not running**
 `409` Conflict
 ```typescript
 {
+  type: 'GAME_NOT_RUNNING',
   message: String
 }
 ```
@@ -234,6 +244,15 @@ JWT předán v `Authorisation` headeru
 ```typescript
 {
   type: 'CARD_NOT_IN_HAND',
+  message: String
+}
+```
+
+**Player can't play this card**
+`409` Conflict
+```typescript
+{
+  type: 'CANNOT_PLAY_THIS',
   message: String
 }
 ```
