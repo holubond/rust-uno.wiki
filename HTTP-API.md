@@ -150,6 +150,7 @@ JWT předán v `Authorisation` headeru
 ```typescript
 {
   cards: Card[],
+  next: String // Jméno hráče, který je po líznutí na tahu
 }
 ```
 
