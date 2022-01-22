@@ -40,7 +40,8 @@ Pro běžící hru
     color: 'RED' | 'YELLOW' | 'GREEN' | 'BLUE' | 'BLACK',
     type: 'VALUE' | 'SKIP' | 'REVERSE' | 'DRAW2' | 'DRAW4' | 'WILD',
     value: Number | undefined //pouze pokud je karta typu VALUE
-  }[]
+  }[],
+  lastCard: Card
 }
 ```
 
