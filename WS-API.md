@@ -42,6 +42,7 @@ Pro běžící hru
     value: Number | undefined //pouze pokud je karta typu VALUE
   }[],
   lastCard: Card
+  is_clockwise_direction: boolean
 }
 ```
 
