@@ -184,3 +184,65 @@ JWT předán v `Authorisation` headeru
   message: String
 }
 ```
+
+# Play Card
+
+## Authorisation
+Ověření, že akci provádí hráč na tahu
+JWT předán v `Authorisation` headeru
+
+## HTTP Request
+
+**POST** `GS/game/{gameID}/playCard`
+```typescript
+{
+  card: Card
+}
+```
+
+## HTTP Response(s)
+
+**Success**
+`204` No content
+
+**No auth token provided by the client**
+`401` Unauthorised
+```typescript
+{
+  message: String
+}
+```
+
+**Token does not prove action was played by the current player**
+`403` Forbidden
+```typescript
+{
+  message: String
+}
+```
+
+**Game not found**
+`404` Not Found
+```typescript
+{
+  message: String
+}
+```
+
+**Card is not in player's hand**
+`409` Conflict
+```typescript
+{
+  type: 'CARD_NOT_IN_HAND',
+  message: String
+}
+```
+
+**Game is not running**
+`409` Conflict
+```typescript
+{
+  type: 'GAME_NOT_RUNNING',
+  message: String
+}
+```
