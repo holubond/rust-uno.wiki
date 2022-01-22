@@ -207,7 +207,8 @@ JWT předán v `Authorisation` headeru
 **POST** `GS/game/{gameID}/playCard`
 ```typescript
 {
-  card: Card
+  card: Card,
+  newColor: RED | BLUE | GREEN | YELLOW | undefined
 }
 ```
 
