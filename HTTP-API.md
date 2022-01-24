@@ -208,7 +208,8 @@ JWT předán v `Authorisation` headeru
 ```typescript
 {
   card: Card,
-  newColor: RED | BLUE | GREEN | YELLOW | undefined
+  newColor: RED | BLUE | GREEN | YELLOW | undefined,
+  saidUno: boolean
 }
 ```
 
@@ -216,6 +217,14 @@ JWT předán v `Authorisation` headeru
 
 **Success**
 `204` No content
+
+**Cannot say UNO**
+`400` Bad request
+```typescript
+{
+  message: String
+}
+```
 
 **No auth token provided by the client**
 `401` Unauthorised
