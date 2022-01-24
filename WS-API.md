@@ -109,3 +109,35 @@ Oznámení o tom, že se hráč zbavil poslední karty a vyhrál
 }
 ```
 
+---
+
+# PENALTY
+
+Hráči, který zapomněl říct UNO, přijdou další karty do ruky
+
+*Zpráva jde jen příjemci karet*
+
+```typescript
+{
+  type: 'PENALTY',
+  cards: Card[]
+}
+```
+
+---
+
+# GAINED_CARDS
+
+Informace ostatním hráčům, že jiný hráč získal určitý počet karet (zapomněl říct UNO).
+
+*Zpráva jde všem, kromě penalizovaného.*
+
+*Není možné využít DRAW, protože tato zpráva nemění hráče na tahu*
+
+```typescript
+{
+  type: 'GAINED_CARDS',
+  who: String   // jméno hráče, který dostal karty
+  cards: Number // počet karet, které ten chudák dostal
+}
+```
