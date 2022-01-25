@@ -250,6 +250,14 @@ JWT předán v `Authorisation` headeru
 }
 ```
 
+**Player not found**
+`404` Not Found
+```typescript
+{
+  message: String
+}
+```
+
 **Card is not in player's hand**
 `409` Conflict
 ```typescript
@@ -274,5 +282,22 @@ JWT předán v `Authorisation` headeru
 {
   type: 'GAME_NOT_RUNNING',
   message: String
+}
+```
+
+**Player cannot play - it is not their turn**
+`409` Conflict
+```typescript
+{
+  type: 'NOT_YOUR_TURN',
+  message: String
+}
+```
+
+**CreateStatusMessage error**
+`500` Internal server error
+```typescript
+{
+  message: String //správně bychom měli chybu zalogovat a uživateli dát jen ID logu, o vnitřním fungování serveru by neměl mít potuchy. Ale pro naše potřeby to klidně oznamme, ať víme, co se děje, když nám to nebude fungovat
 }
 ```
