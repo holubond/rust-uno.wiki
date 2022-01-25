@@ -2,7 +2,7 @@ Každá WS zpráva pro klienta obsahuje pole `type`, které definuje typ zprávy
 
 ##### Navázání spojení
 *Klient -> Game Server*
-`GS/game/{gameID}/player/{name}/token/{token}`
+`GS/ws/token/{token}`
 
 ---
 
