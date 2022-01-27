@@ -136,7 +136,7 @@ Informace ostatním hráčům, že jiný hráč získal určitý počet karet (z
 
 ```typescript
 {
-  type: 'GAINED CARDS',
+  type: 'GAINED CARD',
   who: String   // jméno hráče, který dostal karty
   cards: Number // počet karet, které ten chudák dostal
 }
