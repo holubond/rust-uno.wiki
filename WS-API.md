@@ -138,6 +138,6 @@ Informace ostatním hráčům, že jiný hráč získal určitý počet karet (z
 {
   type: 'GAINED CARD',
   who: String   // jméno hráče, který dostal karty
-  cards: Number // počet karet, které ten chudák dostal
+  number: Number // počet karet, které ten chudák dostal
 }
 ```
