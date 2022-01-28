@@ -187,6 +187,15 @@ JWT předán v `Authorisation` headeru
 }
 ```
 
+**Player cannot play - it is not their turn**
+`409` Conflict
+```typescript
+{
+  type: 'NOT_YOUR_TURN',
+  message: String
+}
+```
+
 **Game is not running**
 `409` Conflict
 ```typescript
