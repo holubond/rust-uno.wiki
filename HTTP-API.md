@@ -1,5 +1,8 @@
 Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/foo` tak značí zdroj `/foo` na Load Balanceru. Komunikace mezi LB a GS má stejný formát jako ta mezi klientem a LB.
 
+Všechny dotazy na `GS` používají gameID ve formě 10 znaků `a-zA-Z0-9_-`
+U dotazů na `LB` je specifikováno, jaký typ ID se používá.
+
 ---
 
 # Create Game
@@ -20,8 +23,8 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 `201` Created
 ```typescript
 {
-  gameID: String,
-  server: String, // IP (+port)
+  gameID: String, // ID je ve tvaru <game-id>@<server-id>
+  server: String, // doménové jméno (na localhost-hosted GS ip a port)
   token: String
 }
 ```
@@ -33,6 +36,31 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
   message: String
 }
 ```
+
+---
+
+# Získání ID hry a adresy herního serveru
+
+## HTTP Request
+**GET** `/gameServer/{fullGameID}`
+
+***fullGameID** je ve tvaru `<game-id>@<server-id>`*
+
+*Bez těla*
+
+#HTTP Response
+
+**Success**
+`200` Ok
+```
+{
+  gameID: String,
+  server: String,
+}
+```
+
+**Game server not found**
+`404` Not found
 
 ---
 
@@ -53,7 +81,6 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 `201` Created
 ```typescript
 {
-  server: String, // IP (+port)
   token: String
 }
 ```
