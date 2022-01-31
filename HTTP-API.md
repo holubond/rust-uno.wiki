@@ -40,7 +40,7 @@ Každé URI začíná na `LB` - Load Balancer, nebo na `GS` - Game Server. `LB/f
 
 ## HTTP Request
 
-**POST** `LB/game/{gameID}/player`
+**POST** `GS/game/{gameID}/player`
 ```typescript
 {
   name: String //jméno autora
