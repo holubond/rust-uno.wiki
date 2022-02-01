@@ -71,7 +71,7 @@ U dotazů na `LB` je specifikováno, jaký typ ID se používá.
 **POST** `GS/game/{gameID}/player`
 ```typescript
 {
-  name: String //jméno autora
+  name: String //jméno hráče
 }
 ```
 
@@ -173,13 +173,8 @@ JWT předán v `Authorisation` headeru
 ## HTTP Response(s)
 
 **Success**
-`200` Ok
-```typescript
-{
-  cards: Card[],
-  next: String // Jméno hráče, který je po líznutí na tahu
-}
-```
+`204` No content
+*Bez těla*
 
 **No auth token provided by the client**
 `401` Unauthorised

@@ -81,8 +81,6 @@ Hráč zahrál kartu
 Hráč si líznul kartu/karty.
 Tato zpráva jde všem hráčům kromě toho, který si lízl.
 
-*Původní návrh: ~~Pokud je zpráva určena hráči, který si líznul, je `cards` typu `Card[]`, jinak `Number`~~*
-
 *Server->klient*
 
 ```typescript
@@ -91,6 +89,23 @@ Tato zpráva jde všem hráčům kromě toho, který si lízl.
   who: String,            // jméno hráče, který si líznul
   next: String,           // jméno hráče, který je tímto vyzván k tahu
   cards: Number           // počet karet, které si hráč lízl
+}
+```
+
+---
+
+# DRAW ME
+
+Hráč si líznul karty.
+Tato zpráva jde pouze hráči, který si líznul
+
+*Server->klient*
+
+```typescript
+{
+  type: 'DRAW ME',
+  cards: Card[],
+  next: String // Jméno hráče, který je po líznutí na tahu
 }
 ```
 
